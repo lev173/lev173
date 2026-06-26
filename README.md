@@ -8,8 +8,9 @@ Information Technology student with a strong passion for software development, a
 - **Tools & OS:** Git, GitHub, VS Code, Windows 11
 
 ## 🚀 Featured Projects
-- **[Text-Insight-Analyzer](https://github.com/lev173/Text-Insight-Analyzer)** — Automated text analysis tool written in Python. Processes text data and extracts meaningful metrics.
-- **Jarvis Assistant** *(In Development)* — A Python-based voice-controlled PC assistant to automate daily desktop tasks.
+
+* **[Text-Insight-Analyzer](https://github.com/lev173/Text-Insight-Analyzer)** — Automated text analysis tool written in Python. Processes text data and extracts meaningful metrics.
+* **[Jarvis-Voice-Assistant](https://github.com/lev173/Jarvis-Voice-Assistant)** — A Python-based voice-controlled PC assistant to automate daily desktop tasks.
 
 ## 📊 GitHub Stats
 ![Lev's GitHub Stats](https://github-readme-stats.vercel.app/api?username=lev173&show_icons=true&theme=tokyonight)
